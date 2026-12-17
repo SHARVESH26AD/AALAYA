@@ -1,5 +1,5 @@
 " AALAYA AI "
-' Intelligent Property Management & AI-Powered Property Intelligence '
+### Intelligent Property Management & AI-Powered Property Intelligence '
 
 **Smarter Property Decisions. Better Property Care.**
 
